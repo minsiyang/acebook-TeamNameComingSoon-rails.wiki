@@ -1,0 +1,5 @@
+Today the pairs were Mini/Ola and Nadine/Chris
+
+Nadine/Chris - working on UD section of CRUD so that all posts can be deleted and a post that is less than 10 mins old can be updated. This was all implemented and we have a pull request coming tomorrow to make sure everyone understands the code and is happy with everything. There was some very basic Bootstrap and CSS also added to the file as look at a white screen is hard on the eyes!!
+
+Minsi/Ola - working on the Sign-up/Sign-in. Both agreed (so do Nadine and Chris!) that rails are a different beast! The previous knowledge of Sinatra does not really help when trying to set up pages/db or authentication. Because of this, they made the correct decision to start over and do some extra reading to ensure that everything we are doing is best practice and most efficient. 
