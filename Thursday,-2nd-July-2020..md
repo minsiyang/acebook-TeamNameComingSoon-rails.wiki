@@ -5,7 +5,7 @@ Team Roles
  - Tech/Shrink: Nadine
 
 Morning session 
- - 10:00am we began our planning session and agreed we were going to mob the authentication branch.
+ - 10:00am we began our planning session and agreed we to mob the authentication branch.
  - We agreed a 20min drive each with a 10mins break after 40mins. 
 
 Afternoon session
